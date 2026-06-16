@@ -1,0 +1,10 @@
+# netlify.toml – Konfigurasi deploy Netlify
+
+[build]
+  publish = "."   # folder yang di-deploy (root = index.html ada di sini)
+
+# Redirect semua path ke index.html (SPA)
+[[redirects]]
+  from = "/*"
+  to   = "/index.html"
+  status = 200
